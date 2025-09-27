@@ -1,0 +1,31 @@
+# IntelliJ IDEA project files
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Compiled class files
+*.class
+
+# JARs (if they're external libraries, not your code)
+*.jar
+
+# Logs
+*.log
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Build directories
+out/
+build/
+target/
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Ignore macros (optional, not needed in repo)
+macros/
